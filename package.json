@@ -8,16 +8,16 @@
   ],
   "scripts": {
     "render-build": "npm install --include=dev && npm --workspace client run build",
-
+    "postinstall": "npm run render-build",
     "dev": "concurrently -k -n api,web -c green,cyan \"npm:dev:server\" \"npm:dev:client\"",
     "dev:server": "npm --workspace server run dev",
     "dev:client": "npm --workspace client run dev -- --host 0.0.0.0",
     "build": "npm --workspace client run build",
     "start": "npm --workspace server start",
     "verify:atlas": "npm --workspace server run verify:atlas"
-  },
+  , "engines": { "node": ">=20 <23" } },
   "devDependencies": {
     "@rollup/wasm-node": "^4.68.3",
     "concurrently": "^9.1.2"
-  }
-}
+  , "engines": { "node": ">=20 <23" } }
+, "engines": { "node": ">=20 <23" } }
