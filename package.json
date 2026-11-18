@@ -7,7 +7,7 @@
     "server"
   ],
   "scripts": {
-    "render-build": "npm install --include=dev && npm --workspace client run build",
+    "render-build": "npm install && npm --workspace client run build",
     "postinstall": "npm run render-build",
     "dev": "concurrently -k -n api,web -c green,cyan \"npm:dev:server\" \"npm:dev:client\"",
     "dev:server": "npm --workspace server run dev",
